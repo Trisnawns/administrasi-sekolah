@@ -34,6 +34,14 @@ Sistem ini menggunakan Role-Based Access Control (Spati Laravel Permission) yang
 
 ---
 
+Tech Stack & Requirements
+- Framework: Laravel 10.x (PHP 8.1+)
+- Database: MySQL 8+ / MariaDB
+- Frontend: HTML5, CSS3, Bootstrap 5, JavaScript Vanilla (Webcam API untuk Selfie)
+- Library: spatie/laravel-permission (untuk RBAC), barryvdh/laravel-dompdf (untuk export PDF).
+
+---
+
 Akun Demo (Testing Credentials)
 
 Gunakan akun berikut untuk menguji coba fitur berdasarkan role (Password untuk semua akun: password):
