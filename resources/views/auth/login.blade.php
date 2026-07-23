@@ -45,21 +45,14 @@
             </div>
         </div>
 
-        <!-- Remember & Forgot -->
-        <div class="d-flex justify-content-between align-items-center mb-4">
+        <!-- Remember -->
+        <div class="mb-4">
             <div class="form-check">
                 <input class="form-check-input" type="checkbox" name="remember" id="remember">
                 <label class="form-check-label text-muted" for="remember" style="font-size:0.82rem;">
                     Ingat saya
                 </label>
             </div>
-            @if (Route::has('password.request'))
-                <a href="{{ route('password.request') }}"
-                   class="text-decoration-none"
-                   style="font-size:0.82rem; color:#3d5a99; font-weight:500;">
-                    Lupa kata sandi?
-                </a>
-            @endif
         </div>
 
         <!-- Submit -->
