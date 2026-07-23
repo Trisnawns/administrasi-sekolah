@@ -41,6 +41,22 @@ Tech Stack & Requirements
 - Library: spatie/laravel-permission (untuk RBAC), barryvdh/laravel-dompdf (untuk export PDF).
 
 ---
+Dokumentasi Tampilan Projek
+
+1. Foto Cover/Dashboard
+<img width="1919" height="1014" alt="image" src="https://github.com/user-attachments/assets/5982e106-037f-4600-a6d4-b8aac7865c01" />
+
+2. Dashboard Guru terdapat fitur "Webcam Selfie"
+<img width="1916" height="1006" alt="image" src="https://github.com/user-attachments/assets/fac06c71-830b-4455-93e7-9ace4dd6622e" />
+
+3. Foto Approval perizinan
+<img width="1915" height="1000" alt="image" src="https://github.com/user-attachments/assets/5422497d-6f4a-4672-8fee-a2350fdc6744" />
+
+4. Foto Hasil Export PDF
+<img width="1919" height="1013" alt="image" src="https://github.com/user-attachments/assets/4ef3f6dd-ff98-41f0-8a8b-e951fec72fcb" />
+<img width="1904" height="852" alt="image" src="https://github.com/user-attachments/assets/48a38857-b15a-4c92-a8cd-8991c2d7842c" />
+
+---
 
 Akun Demo (Testing Credentials)
 
